@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>READ-WITH-US</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="theme-color" content="#E2AF6C">
+</head>
+<body>
+    <!--start nav-->
+    <nav>
+        <div class="container">
+            <a class="brand" href="index.html">
+                <div class="brand-icon">📚</div>
+                <div class="brand-text">
+                    <p class="brand-name">Read With Us</p>
+                    <span class="brand-tagline">Discover Stories</span>
+                </div>
+            </a>
+            <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <ul>
+                    <li><a href="#header">📖 Books</a></li>
+                    <li><a href="#sec-novels">✨ Novels</a></li>
+                    <li><a href="#sec2">📬 Contact</a></li>
+                </ul>
+            </div>
+            <button id="cart-toggle" aria-label="Open cart" title="Open cart" class="cart-btn">🛒 Cart <span id="cart-count">0</span></button>
+        </div>
+    </nav>
+    <!--end nav-->
+
+<!-- < !-- start header --> 
+    <header id="header">
+        <img src="img/0.jpg" alt="books banner">
+        <div class="hero">
+            <h1>فقدت السيطرة تماماً لم تعد لدي القدره أبدا علي دوزنة الوقت ومشوار القراءة واقتناء الكتب ومع ذلك كل كتاب جديد يصبح "مستهدفاً" وغاية دائما</h1>
+        </div>
+    </header>
+    <!-- end header -->
+       <!-- start Projects section -->
+     
+       <section id="sec1">
+        <div class="container">
+            <h2> B O O Ks </h2>
+            <hr>
+            <div id="books-grid" class="project-grid"></div>
+
+        </div>
+       </section>
+
+
+
+       <section id="sec-novels">
+        <div class="container">
+            <h3>N O V E Ls</h3>
+            <hr>
+            <div id="novels-grid" class="project-grid"></div>
+        </div>
+       </section>
+        <!-- end book and novel section -->
+        
+        <!-- start Chat section -->
+        <section id="sec-chat">
+            <div class="container">
+                <h3>💬 Book Lovers Chat</h3>
+                <hr>
+                <div class="chat-wrapper">
+                    <div id="chat-box" class="chat-box">
+                        <div class="chat-message system">
+                            <p>Welcome to Book Lovers Chat! Share your favorite books and discuss with other readers.</p>
+                        </div>
+                    </div>
+                    <div class="chat-input-area">
+                        <input id="chat-input" type="text" placeholder="Share your thoughts about books..." aria-label="Chat message">
+                        <button id="chat-send">Send</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end Chat section -->
+        
+        <!-- start Contact section -->
+    <section id="sec2">
+        <div class="container">
+            <h4>Contact with us</h4>
+            <hr>
+            <p>" Tell us whether you benefited from us or not "</p>
+            <form>
+                <input type="text" placeholder="Name">
+                <input type="email" placeholder="Email">
+                <input type="text" placeholder="Subject">
+                <input type="text" placeholder="Comment">
+                <button type="submit">send message</button>
+            </form>
+            <p>OUR location</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d13659.940073106314!2d33.785280099999994!3d31.1379308!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sar!2seg!4v1652477196342!5m2!1sar!2seg" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>        </div>
+    </section>
+    <!-- end Contact section -->
+            <!-- cart drawer -->
+            <aside id="cart-drawer" class="cart-drawer" aria-hidden="true">
+                <button id="close-cart" aria-label="Close cart">×</button>
+                <h3>Your cart</h3>
+                <div id="cart-items"></div>
+                <div id="cart-summary">Total: <strong id="cart-total">0.00</strong></div>
+                <button id="checkout">Checkout</button>
+            </aside>
+
+            <!-- start footer -->
+      <footer>
+        <p>Desighned by <a href="#">  AYA ELDEEB</a></p>
+    </footer>
+    <!-- end footer -->
+
+        <script src="js/app.js"></script>
+</body>
+</html>
